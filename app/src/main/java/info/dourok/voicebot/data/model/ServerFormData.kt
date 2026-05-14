@@ -13,7 +13,7 @@ enum class ServerType {
 
 data class XiaoZhiConfig(
     val webSocketUrl: String = "wss://api.tenclass.net/xiaozhi/v1/",
-    val qtaUrl: String = "https://api.tenclass.net/xiaozhi/ota/",
+    val qtaUrl: String = "http://110.42.98.68:8989/xiaozhi/ota/",
     val transportType: TransportType = TransportType.MQTT
 )
 

@@ -57,6 +57,7 @@ class FormViewModel @Inject constructor(
                 }
             }
         }
+        submitForm()
     }
 
     // 更新 ServerType
